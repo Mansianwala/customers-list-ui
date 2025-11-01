@@ -1,0 +1,44 @@
+:root{--bg:#f7f8fb;--card:#fff;--muted:#666}
+*{box-sizing:border-box}
+:root{--bg:#f7f8fb;--card:#fff;--muted:#6b7280}
+*{box-sizing:border-box}
+.app{max-width:1200px;margin:20px auto;padding:8px}
+body{font-family:Inter,Segoe UI,Arial;background:var(--bg);margin:0;color:#111}
+.app-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.app > main{width:100%}
+.table-wrapper{background:#fff}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{height:36px}
+.sub{color:var(--muted);font-size:14px}
+.badge{background:#e6ffed;color:#047857;padding:4px 8px;border-radius:999px;margin-left:8px;font-weight:600}
+.controls{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.controls input{flex:1;padding:10px 12px;border:1px solid #e6e6e6;border-radius:8px;background:#fff;background-image:url('/media/test_Search-3.svg');background-repeat:no-repeat;background-position:12px center;padding-left:40px}
+.controls input::placeholder{color:#9ca3af}
+.filters{position:relative}
+.filters button{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;border:1px solid #e6e6e6;background:#fff}
+.filters-dropdown{position:absolute;top:44px;right:0;background:var(--card);border:1px solid #e6e6e6;padding:8px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+
+.filters-dropdown-portal{z-index:9999;min-width:180px;background:#fff;border:1px solid #e6e6e6;padding:0;border-radius:6px;box-shadow:0 8px 24px rgba(16,24,40,0.08)}
+.filters-dropdown-portal::before{content:'';position:absolute;width:10px;height:10px;background:var(--card);transform:rotate(45deg);top:-6px;left:16px;border-left:1px solid #e6e6e6;border-top:1px solid #e6e6e6}
+.filters-dropdown-portal div{padding:10px 16px;white-space:nowrap}
+.filters-dropdown-portal div:hover{background:#fafafa}
+.table-container{height:640px;overflow:auto;background:var(--card);border-radius:8px;border:1px solid #eaeaea}
+table.customers{width:100%;border-collapse:collapse}
+table.customers thead th{position:sticky;top:0;background:#fff;padding:14px 16px;border-bottom:1px solid #eee;z-index:2;cursor:pointer;text-align:left}
+table.customers tbody td{padding:14px 16px;border-bottom:1px solid #f3f3f3}
+table.customers tbody tr:hover{background:#fbfdff}
+.avatar{width:40px;height:40px;border-radius:50%;margin-right:12px}
+.name-cell{display:flex;align-items:center}
+.small{color:var(--muted);font-size:12px}
+.loading{padding:8px;color:var(--muted);font-size:13px}
+
+.added-by-cell{display:flex;align-items:center;gap:8px}
+.by-avatar{width:20px;height:20px;border-radius:50%}
+
+/* make header columns similar spacing to screenshot */
+table.customers thead th:nth-child(1){width:64px}
+table.customers thead th:nth-child(2){width:360px}
+table.customers thead th:nth-child(3){width:120px}
+table.customers thead th:nth-child(4){width:280px}
+table.customers thead th:nth-child(5){width:200px}
+table.customers thead th:nth-child(6){width:200px}
